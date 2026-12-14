@@ -1,34 +1,45 @@
-# Hack36_Project_Team MISFITS
-Hack36 MNNIT Allahabad Hackathon Submission
-# American Sign Language Detection using Deep Neural Networks
-American Sign Language (ASL) is a visual language. With signing, the brain processes linguistic information through the eyes. The shape, placement, and movement of the hands, as well as facial expressions and body movements, all play important parts in conveying information. It is the primary language of many North Americans who are deaf and hard of hearing, and is used by many hearing people as well. The project can be used by dumb people to easily communicate with people who doesn't understand sign language.
-![ASL](https://user-images.githubusercontent.com/35381035/74564913-1e48d600-4f96-11ea-86fa-4e854ec77975.jpg)
+# Sign Language Detection Using Deep Neural Networks
 
-## Formation of message using finger spelling in ASL
+## Project Overview
 
-Fingerspelling is part of ASL and is used to spell out English words. In the fingerspelled alphabet, each letter corresponds to a distinct handshape. Fingerspelling is often used for proper names or to indicate the English word for something. We are using **Convolutional Neural Networks** to predict the sign language letter and combine those predicted letters to form the sentence to be conveyed.
-The message will then be converted from text to speech using Python's built-in support.
-The input will be provided in real time using the webcam.
+This project explores American Sign Language (ASL) alphabet recognition using Deep Learning and Computer Vision.
 
-## Data Source
-https://www.kaggle.com/grassknoted/asl-alphabet
+The system uses Convolutional Neural Networks (CNN) to classify hand gestures and predict corresponding alphabet characters.
 
-## Project Demo
-https://www.youtube.com/watch?v=mIyWNsGfHAQ
+## Key Features
 
-### Prediction of Alphabet A
+- ASL alphabet recognition
+- CNN-based image classification
+- Real-time webcam input (as implemented in the original project)
+- Predicted letter combination into messages
+- Text-to-speech output
 
-![WhatsApp Image 2020-02-16 at 6 15 27 AM](https://user-images.githubusercontent.com/35381035/74597347-064f8000-5084-11ea-9873-284635181e3c.jpeg)
+## Technologies Used
 
-### Prediction of Alphabet L
+- Python
+- TensorFlow / Keras
+- Convolutional Neural Networks
+- OpenCV
+- Jupyter Notebook
 
-![WhatsApp Image 2020-02-16 at 6 14 19 AM](https://user-images.githubusercontent.com/35381035/74597364-4878c180-5084-11ea-8125-607075f8dd57.jpeg)
+## Dataset
 
-### Final Message
+ASL Alphabet Dataset:
+https://www.kaggle.com/datasets/grassknoted/asl-alphabet
 
-![WhatsApp Image 2020-02-16 at 6 13 45 AM](https://user-images.githubusercontent.com/35381035/74597368-5a5a6480-5084-11ea-8164-ccb37b95a272.jpeg)
+## Project Structure
 
+- `script.py` – Main Python script
+- `new.ipynb` – Model development notebook
+- `requirements.txt` – Dependencies
+- `finalModel.h5` – Trained model
+- `finalModelGray.h5` – Grayscale model
 
+## Learning and Development
 
+This repository is a fork and learning-based exploration of an existing implementation. Original project and contributors are credited in the repository history.
 
+## Original Source
+
+https://github.com/0xnaman1/American-Sign-Language-Detection-using-Computer-Vision
 
